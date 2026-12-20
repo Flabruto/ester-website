@@ -635,3 +635,9 @@ li {
     padding: 30px 0 40px;
   }
 }
+/* Preserve official ESTeR capitalisation */
+
+#about .eyebrow,
+.congress-kicker {
+  text-transform: none;
+}
