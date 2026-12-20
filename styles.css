@@ -664,3 +664,96 @@ html {
     padding: 36px 12px;
   }
 }
+
+/* Message from the President */
+
+.president-section {
+  padding: 60px 0;
+  background: var(--white);
+}
+
+.president-heading {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.president-heading h2 {
+  margin: 8px 0 0;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.president-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.president-portrait {
+  text-align: center;
+}
+
+.president-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.president-name {
+  color: var(--navy);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.president-role {
+  color: var(--blue);
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.president-society {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.president-message {
+  color: var(--ink);
+  font-size: 1.06rem;
+  line-height: 1.75;
+}
+
+.president-message p {
+  margin: 0 0 18px;
+}
+
+.president-message p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .president-section {
+    padding: 40px 0;
+  }
+
+  .president-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .president-portrait {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+
+  .president-message {
+    font-size: 1rem;
+  }
+}
