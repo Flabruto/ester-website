@@ -757,3 +757,50 @@ html {
     font-size: 1rem;
   }
 }
+
+/* Unified responsive navigation */
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px 20px;
+  font-size: 0.85rem;
+}
+
+.site-header nav a {
+  white-space: nowrap;
+}
+
+.site-header nav a[aria-current="page"] {
+  font-weight: 700;
+}
+
+@media (max-width: 1000px) {
+  .header-inner {
+    flex-direction: column;
+    justify-content: center;
+    padding: 14px 0;
+    gap: 12px;
+  }
+
+  .site-header nav {
+    justify-content: center;
+  }
+
+  html {
+    scroll-padding-top: 150px;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-header nav {
+    gap: 8px 14px;
+    font-size: 0.78rem;
+  }
+
+  html {
+    scroll-padding-top: 190px;
+  }
+}
