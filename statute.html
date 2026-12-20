@@ -321,6 +321,45 @@
       }
     }
 
+/* Responsive navigation */
+
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px 20px;
+  font-size: 0.85rem;
+}
+
+header nav a {
+  white-space: nowrap;
+}
+
+@media (max-width: 1000px) {
+  .header-inner {
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 20px;
+  }
+
+  header nav {
+    justify-content: center;
+  }
+
+  .brand {
+    text-align: center;
+  }
+}
+
+@media (max-width: 560px) {
+  header nav {
+    gap: 8px 14px;
+    font-size: 0.78rem;
+  }
+}
+
   </style>
 </head>
 
@@ -334,11 +373,17 @@
       <span class="brand-subtitle">European Society of Teleradiology</span>
     </a>
 
-    <nav>
-      <a href="index.html#about">About</a>
-      <a href="index.html#mission">Mission</a>
-      <a href="statute.html" class="active">Statute</a>
-    </nav>
+   
+<nav aria-label="Primary navigation">
+  <a href="index.html#about">About</a>
+  <a href="board.html">Founding Board</a>
+  <a href="index.html#membership">Membership</a>
+  <a href="index.html#congress">Congress</a>
+  <a href="index.html#president">President's Message</a>
+  <a href="index.html#mission">Mission &amp; Aims</a>
+  <a href="statute.html" class="active" aria-current="page">Statute</a>
+</nav>
+
 
   </div>
 </header>
